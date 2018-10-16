@@ -10,6 +10,6 @@ The Provar license included in this project is a limited trial and you must purc
 * CircleCI : In progress
 * Heroku Pipeline : Planned
 * Bitbucket Pipeline
-* VSTS (MS DevOps) Pipeline
+* VSTS (Azure DevOps) Pipeline
 * Gitlab
 
